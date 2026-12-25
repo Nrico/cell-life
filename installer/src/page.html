@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Cell Life: a drop of pond water that lives on a D1 mini and a 1.4 inch screen. Install it from your browser.">
+<title>Cell Life: a drop of pond water for your desk</title>
+<!-- Flashing code: Espressif esptool-js and esp-flasher-stub (Apache-2.0), pako (MIT and Zlib), atob-lite (MIT). See licenses.txt. -->
+<style>/*CSS*/</style>
+</head>
+<body>
+<header>
+  <div id="slide">
+    <div id="label">
+      <h1>Cell Life</h1>
+      <p id="lead">A drop of pond water that lives on a tiny screen. The cells in it feed, breathe, divide, hunt and catch viruses. Nobody steers them.</p>
+      <div id="panel"><div aria-live="polite"><h2 id="head"></h2><p id="text"></p></div><div id="act"></div></div>
+    </div>
+    <div id="specimen">
+      <svg id="stain" viewBox="0 0 600 600" aria-hidden="true"><path d="M92 128C170 20 300 52 402 34s190 74 176 196-38 118 2 214-108 150-214 128-176 38-272-18S-8 398 22 316 34 208 92 128Z"/></svg>
+      <figure><img id="view" alt="" width="128" height="128"><figcaption id="caption"></figcaption></figure>
+      <div id="views" role="group" aria-label="Choose a view"></div>
+    </div>
+  </div>
+</header>
+<main>
+  <section>
+    <h2>Who lives in the water</h2>
+    <ul id="who">
+      <li><img src="clips/c-alga.png" alt="" width="15" height="15"><div><h3>Alga</h3><p>Green, with a stiff square wall. It swims up to the light by day and turns light and CO₂ into sugar and oxygen. Spare sugar leaks out and feeds the others.</p></div></li>
+      <li><img src="clips/c-amoeba.png" alt="" width="15" height="15"><div><h3>Amoeba</h3><p>Orange. It follows food, and it heads for oxygen when it starts to suffocate. It breathes out the CO₂ the algae need.</p></div></li>
+      <li><img src="clips/c-hunter.png" alt="" width="15" height="15"><div><h3>Hunter</h3><p>Purple and fringed. When it gets hungry it chases smaller cells and swallows them whole. With nothing to catch, it starves.</p></div></li>
+      <li><svg viewBox="0 0 15 15" width="15" height="15" aria-hidden="true"><path fill="#141a2c" d="M0 0h15v15H0z"/><path fill="#fff" d="M7 4h1v3h3v1H8v3H7V8H4V7h3z"/></svg><div><h3>Phage</h3><p>A white speck. It takes over a cell and bursts it. Cells that fight one off pass some of that resistance to their daughters.</p></div></li>
+    </ul>
+  </section>
+  <section id="budget">
+    <h2>Every cell has to earn its living</h2>
+    <p>Sugar becomes a little energy on its own and much more with oxygen. Energy pays for swimming and for building protein. A cell with enough protein, energy and sugar divides into two daughters that differ slightly from their parent. One that runs out digests its own parts, then dies and spills what’s left into the water for the others.</p>
+    <p>So the pond has booms, plagues and quiet stretches, and no two runs go the same way. A day in the water lasts about two minutes.</p>
+  </section>
+  <section id="how">
+    <div><h2>What you need</h2>
+      <p>A LOLIN <b>D1 mini Lite</b> and the LOLIN <b>TFT 1.4 shield</b>, which plugs onto its pins. Nothing else to wire, and no phone or Wi-Fi.</p>
+      <p>The regular D1 mini uses the same pins and should work too, but Cell Life has only been tried on the Lite.</p></div>
+    <div><h2>If the board isn’t found</h2>
+      <p>Try another USB cable, since some only carry power. Close any other program that is talking to the board.</p>
+      <p>Still missing from the list? Your computer may need a driver for the board’s CH340 USB chip.</p></div>
+    <div><h2>Leave it running</h2>
+      <p>It moves between the pond, the inside of one cell and the population chart by itself. If a cell in the pond has white brackets, that’s the one it is following.</p></div>
+  </section>
+  <footer><a href="https://github.com/Nrico/cell-life">Where to buy the parts, how it works and the source code</a></footer>
+</main>
+<script>/*ESPTOOL*/</script>
+<script>/*DATA*/</script>
+<script>/*APP*/</script>
+</body>
+</html>

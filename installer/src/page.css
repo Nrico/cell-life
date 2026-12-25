@@ -1,0 +1,32 @@
+:root{--stage:#efd3e4;--glass:#fbf4fa;--stain:#c2478f;--ink:#3b1450;--label:#fffdf3;--iodine:#6b2f8f}
+*{box-sizing:border-box;margin:0}html{overflow-x:clip}
+body{background:var(--stage);color:var(--ink);font:500 18px/1.55 "Avenir Next",Avenir,"Nunito Sans","Segoe UI",sans-serif}
+h1,h2,h3{font-family:Rockwell,"Roboto Slab","Rockwell Nova","Clarendon LT Std",serif;font-weight:700;line-height:1.05;text-wrap:balance}
+ul{list-style:none;padding:0}button{font:inherit;color:inherit;cursor:pointer}a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--iodine);outline-offset:3px}
+header{max-width:1360px;margin:auto;padding:clamp(16px,4vw,56px) clamp(16px,4vw,56px) 0}
+#slide{display:grid;grid-template-columns:minmax(300px,.8fr) 1.2fr;background:var(--glass);border:1px solid #fff;border-right-color:#b98dad;border-bottom:5px solid #cfa3c1;border-radius:6px;overflow:hidden}
+#label{background:var(--label);border-right:1px solid #d8c9c0;padding:clamp(24px,3.4vw,48px);display:flex;flex-direction:column;justify-content:center}
+h1{font-size:clamp(58px,6.8vw,98px);letter-spacing:-.035em;line-height:.86}
+#lead{font-size:21px;line-height:1.42;margin-top:24px}
+#panel{margin-top:30px;border-top:3px solid var(--ink);padding-top:20px}
+#head{font-size:24px}#text{margin-top:8px}#act{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+#act button{background:var(--iodine);color:#fff;border:0;border-radius:4px;padding:12px 32px;font-weight:700}
+#act button.quiet{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}#act button:hover{background:var(--ink);color:#fff}
+#bar{display:grid;grid-template-columns:repeat(16,1fr);gap:4px;width:100%}#bar i{aspect-ratio:1;border:2px solid var(--iodine);border-radius:50%;background:#fff}#bar i.on{background:radial-gradient(circle,var(--ink) 0 28%,#d98bc0 32%)}
+#specimen{position:relative;display:grid;justify-items:center;align-content:center;padding:clamp(24px,3.6vw,52px)}
+#stain{position:absolute;inset:0;width:100%;height:100%}#stain path{fill:var(--stain);opacity:.34}
+figure{position:relative;width:min(100%,480px)}
+#view{display:block;width:100%;height:auto;aspect-ratio:1;image-rendering:pixelated;background:#141a2c;border:10px solid #ffffffd9;border-radius:3px}
+figcaption{margin-top:12px;min-height:3.1em;text-align:center;text-wrap:balance}
+#views{position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:8px}
+#views button{border:0;background:#ffffffb8;border-radius:4px;padding:8px 16px;font-weight:600}#views button:hover{background:#fff}#views button.on{background:var(--ink);color:#fff}
+main{max-width:1360px;margin:auto;padding:0 clamp(16px,4vw,56px) 64px}section{margin-top:72px}
+main h2{font-size:clamp(30px,3.4vw,46px);letter-spacing:-.02em}
+#who{display:grid;grid-template-columns:repeat(2,1fr);gap:32px clamp(28px,5vw,72px);margin-top:30px}#who li{display:grid;grid-template-columns:120px 1fr;gap:22px;align-items:start}
+#who img,#who svg{width:120px;height:120px;image-rendering:pixelated;border-radius:3px}#who h3{font-size:26px}#who p{margin-top:6px}
+#budget p{font-size:21px;max-width:40em;margin-top:18px}
+#how{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,56px);border-top:3px solid var(--ink);padding-top:36px}#how h2{font-size:26px}#how p{margin-top:12px}
+footer{margin-top:56px}
+@media(max-width:900px){#slide{grid-template-columns:1fr}#label{border-right:0;border-bottom:1px solid #d8c9c0}#how,#who{grid-template-columns:1fr}}
+@media(max-width:460px){#who li{grid-template-columns:72px 1fr}#who img,#who svg{width:72px;height:72px}}
