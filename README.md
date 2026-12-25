@@ -37,6 +37,8 @@ The regular [D1 mini](https://www.wemos.cc/en/latest/d1/d1_mini.html) has the sa
 2. Choose **USB Serial** in the browser's list and press **Connect**. The install takes under a minute.
 3. The pond appears.
 
+**The web installer is new.** Cell Life itself runs on a real D1 mini Lite, but installing it from this page has only been tested against a simulated board. If it gives you trouble, please open an issue, or use PlatformIO as described below.
+
 Installing replaces whatever is on the board now. The page checks the chip first, and asks before replacing anything it doesn't recognize.
 
 | If this happens | Do this |
